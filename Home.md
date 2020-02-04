@@ -18,6 +18,12 @@ We will try to develop a program able to use the website [Robot Reboot](http://w
 
 ## Project Schedule
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 This project will be organized following a weekly schedule, with at least a meeting per week where progress will be shared and new tasks will be assigned.
 
 | Date          | To do         | Actually done |  Deadlines  |
