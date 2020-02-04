@@ -4,7 +4,7 @@ The point of this project is to develop and improve on existing AI solvers for t
 
 The team is comprised of 7 INSA Toulouse students in the year 4IR-I
 
-1. [Marc Auban](github.com/MarcAuban)
+1. [Marc Auban](https://github.com/MarcAuban)
 2. [Adrien Benard](github.com/AdrienBenard)
 3. [Lous Chauvet-Smart](github.com/louis-cs)
 4. [Charles Dubois](github.com/thefalconone)
