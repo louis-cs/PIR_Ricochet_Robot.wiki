@@ -10,7 +10,7 @@ The team is comprised of 7 INSA Toulouse students in the year 4IR-I
 2. [Adrien Benard](https://github.com/AdrienBenard)
 3. [Louis Chauvet-Smart](https://github.com/louis-cs)
 4. [Charles Dubois](https://github.com/thefalconone)
-5. Jean-Baptiste Jehannin
+5. [Jean-Baptiste Jehannin](http://github.com/Arkelstorp)
 5. [Lucas Molenda](https://github.com/Rhadamanth)
 6. [Arnaud Prieu](https://github.com/Shoarzi)
 
