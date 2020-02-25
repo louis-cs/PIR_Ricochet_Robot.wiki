@@ -24,9 +24,9 @@ This project will be organized following a weekly schedule, with at least a meet
 | Date          | To do         | Actually done |  Deadlines  |
 | ------------- | ------------- | ------------- | ----------- |
 | 03/02      | Conception : which language to use, robot reboot API utilization, project framework creation     | Chose Java because of GUI elements, decided to generate boards rather than use robot reboot website, created maven-based project and started board generation classes |   |
-| 10/02      | Have everyone use maven, Advance gameboard and gameboard UI    |   |   |
-| 17/02      |       |   |   |
-| 24/02      |       |   |   |
+| 10/02      | Have everyone use maven, Advance gameboard and gameboard UI    | Done  |   |
+| 17/02      | Holidays      | Refactored code to have a more intuitive and efficient object-orientated design  |   |
+| 24/02      | Charles, Marc: Finish gameboard generation. Louis, Arnaud, JB: create a GUI to display the gameboard. Lucas, Adrien: Alternative, optimized gameboard   |   |   |
 | 02/03      |       |   |   |
 | 09/03      |       |   |   |
 | 16/03      |       |   |   |
