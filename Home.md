@@ -14,7 +14,7 @@ The team is comprised of 7 INSA Toulouse students in the year 4IR-I
 5. [Lucas Molenda](https://github.com/Rhadamanth)
 6. [Arnaud Prieu](https://github.com/Shoarzi)
 
-We will try to develop a program able to use the website [Robot Reboot](http://www.robotreboot.com/challenge) to train and test, as it gives us both a simple way to generate puzzles, and keeps highscores to test the performance of our solver.
+While the original project was to use the website [Robot Reboot](http://www.robotreboot.com/challenge) to train and test, as it gives us both a simple way to generate puzzles, and keeps highscores to test the performance of our solver. We however decided to develop our own game in Java, as it gives us more control over tests and performance measurements.
 
 ## Project Schedule
 
@@ -26,9 +26,9 @@ This project will be organized following a weekly schedule, with at least a meet
 | 03/02      | Conception : which language to use, robot reboot API utilization, project framework creation     | Chose Java because of GUI elements, decided to generate boards rather than use robot reboot website, created maven-based project and started board generation classes |   |
 | 10/02      | Have everyone use maven, Advance gameboard and gameboard UI    | Done  |   |
 | 17/02      | Holidays      | Refactored code to have a more intuitive and efficient object-orientated design  |   |
-| 24/02      | Charles, Marc: Finish gameboard generation. Louis, Arnaud, JB: create a GUI to display the gameboard. Lucas, Adrien: Alternative, optimized gameboard   |   |   |
+| 24/02      | Charles, Marc: Finish gameboard generation. Louis, Arnaud, JB: create a GUI to display the gameboard. Lucas, Adrien: Alternative, optimized gameboard   | Finished gameboard generation, un-interactive gameboard GUI, abstracted gameboard and created alternative optimized gameboard  |   |
 | 02/03      |       |   |   |
-| 09/03      |       |   |   |
+| 09/03      |   Week off    |   |   |
 | 16/03      |       |   |   |
 | 23/03      |       |   | Feedback on sources by BibINSA, start of project report writing |
 | 30/03      |       |   |   |
