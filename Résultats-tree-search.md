@@ -2,10 +2,9 @@
 
 ## Breadth first, then best first
 On peut faire des recherches assez simples qui utilisent un ou 2 robots, l'algorithme fait quelques milliers d'iterations par seconde.
-`a`
+
 exemple:
-`
-##################################
+> ##################################
 #         |                 |    #
 #_                   y           #
 #      _|                  _|    #
@@ -46,4 +45,3 @@ distanceToObjective: 3
 distanceToObjective: 0
 nombre d'iterations: 2378
 depth: 4
-`
