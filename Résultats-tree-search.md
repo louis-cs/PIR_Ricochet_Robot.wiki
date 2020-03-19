@@ -98,7 +98,7 @@ depth: 5
 
 Le but est d'optimiser le nombre d'itérations en modifiant la fonction de score à un hybride entre breadth first et best first
 
-## UPDATE
+## , Best first, then breadth first
 
 best first puis breadth first est bien plus rapide dans la recherche de solutions : 
 ```
