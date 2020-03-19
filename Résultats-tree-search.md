@@ -5,7 +5,7 @@ On peut faire des recherches assez simples qui utilisent un ou 2 robots, l'algor
 
 exemple:
 > ##################################
-#         |                 |    #
+> #         |                 |    #
 #_                   y           #
 #      _|                  _|    #
 #                    _|        𝕣 #
