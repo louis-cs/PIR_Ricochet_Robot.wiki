@@ -3,8 +3,9 @@
 ## Breadth first, then best first
 On peut faire des recherches assez simples qui utilisent un ou 2 robots, l'algorithme fait quelques dizaines milliers d'iterations par seconde.
 
-exemple:
+exemples:
 ```
+AVANT
 ##################################
 #         |                 |    #
 #_                   y           #
@@ -25,6 +26,7 @@ exemple:
 ##################################
 distanceToObjective: 3
 
+APRES
 ##################################
 #         |                 |    #
 #_                   y           #
@@ -47,5 +49,49 @@ distanceToObjective: 0
 nombre d'iterations: 2378
 depth: 4
 ```
+```
+##################################
+#  y      |               |      #
+#   |_                           #
+#_                        |_     #
+#                      _       _ #
+#                     |          #
+#                      _ b       #
+#        _     _ _      |  _|    #
+#    g    |   |   |  _           #
+#             |_ _|   |          #
+#                      _         #
+#      _|             |  _       #
+#_                      |        #
+#  _     _          |_   _       #
+# |G   r|        _        |    _ #
+#               |    _|          #
+#         |             |        #
+##################################
+distanceToObjective: 2
+
+##################################
+#  y      |               |      #
+#   |_                           #
+#_                        |_     #
+#                      _       _ #
+#                     |          #
+#                      _ b       #
+#        _     _ _      |  _|    #
+#         |   |   |  _           #
+#             |_ _|   |          #
+#                      _         #
+#      _|             |  _       #
+#_                      |        #
+#  _     _          |_   _       #
+# |g    |        _        |    _ #
+#               |    _|          #
+#r        |             |        #
+##################################
+distanceToObjective: 0
+nombre d'iterations: 28702
+depth: 5
+```
+
 
 Le but est d'optimiser le nombre d'itérations en modifiant la fonction de score à un hybride entre breadth first et best first
