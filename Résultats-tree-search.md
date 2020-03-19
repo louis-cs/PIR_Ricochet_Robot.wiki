@@ -97,3 +97,50 @@ depth: 5
 
 
 Le but est d'optimiser le nombre d'itérations en modifiant la fonction de score à un hybride entre breadth first et best first
+
+best first puis breadth first est bien plus rapide dans la recherche de solutions : 
+```
+AVANT
+##################################
+#     |               |          #
+#                      _         #
+# |_                    |        #
+#     |_     _  |_   _           #
+#_       𝔹|   |     |            #
+#        _             y   b   _ #
+#         |    _ _    |_         #
+#             |   |              #
+#  _          |_ _|       |_     #
+#   |                            #
+#_      |_           _|          #
+#                  _        |_   #
+#      r            |            #
+#               |_             _ #
+#                                #
+#    g|             |            #
+##################################
+distanceToObjective: 3
+
+APRES
+##################################
+#     |               |          #
+#                      _         #
+# |_                    |        #
+#     |_     _  |_   _           #
+#_       𝕓|   |     |            #
+#y       _                     _ #
+#         |    _ _    |_         #
+#             |   |              #
+#  _          |_ _|       |_     #
+#   |                            #
+#_      |_           _|          #
+#                  _       g|_   #
+#      r            |            #
+#               |_             _ #
+#                                #
+#     |             |            #
+##################################
+distanceToObjective: 0
+nombre d'iterations: 160
+depth: 6
+```
