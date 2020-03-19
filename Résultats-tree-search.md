@@ -1,7 +1,7 @@
 # Résultats tree search
 
 ## Breadth first, then best first
-On peut faire des recherches assez simples qui utilisent un ou 2 robots, l'algorithme fait quelques milliers d'iterations par seconde.
+On peut faire des recherches assez simples qui utilisent un ou 2 robots, l'algorithme fait quelques dizaines milliers d'iterations par seconde.
 
 exemple:
 ```
@@ -47,3 +47,5 @@ distanceToObjective: 0
 nombre d'iterations: 2378
 depth: 4
 ```
+
+Le but est d'optimiser le nombre d'itérations en modifiant la fonction de score à un hybride entre breadth first et best first
