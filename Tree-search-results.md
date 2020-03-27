@@ -1,11 +1,12 @@
-# Résultats tree search
+# Tree search results
 
-## Breadth first, then best first
-On peut faire des recherches assez simples qui utilisent un ou 2 robots, l'algorithme fait quelques dizaines milliers d'iterations par seconde. Le résultat est le chemin le plus court jusqu'à l'objectif
+## Breadth-first, then best first
 
-exemples:
+We can simulate pretty simple paths using one or two robots, where the algorithm does a few tens of thousands of iterations per second. The result is the shortest path to the goal.
+
+examples:
 ```
-AVANT
+BEFORE
 ##################################
 #         |                 |    #
 #_                   y           #
@@ -26,7 +27,7 @@ AVANT
 ##################################
 distanceToObjective: 3
 
-APRES
+AFTER
 ##################################
 #         |                 |    #
 #_                   y           #
@@ -46,11 +47,11 @@ APRES
 #     |             |            #
 ##################################
 distanceToObjective: 0
-nombre d'iterations: 2378
+iterations: 2378
 depth: 4
 ```
 ```
-AVANT
+BEFORE
 ##################################
 #  y      |               |      #
 #   |_                           #
@@ -71,7 +72,7 @@ AVANT
 ##################################
 distanceToObjective: 2
 
-APRES
+AFTER
 ##################################
 #  y      |               |      #
 #   |_                           #
@@ -91,18 +92,19 @@ APRES
 #r        |             |        #
 ##################################
 distanceToObjective: 0
-nombre d'iterations: 28702
+iterations: 28702
 depth: 5
 ```
 
 
-Le but est d'optimiser le nombre d'itérations en modifiant la fonction de score à un hybride entre breadth first et best first
+Our goal is to optimize the number of iterations by modifying the scoring function to a hybrid between breadth-first and best first
 
 ## Update : Best first, then breadth first
 
 best first puis breadth first est bien plus rapide dans la recherche de solutions, mais le résultat n'est pas optimal : 
+Best first then breadth-first is much quicker in its solution finding, but the result is not optimal:
 ```
-AVANT
+BEFORE
 ##################################
 #     |               |          #
 #                      _         #
@@ -123,7 +125,7 @@ AVANT
 ##################################
 distanceToObjective: 3
 
-APRES
+AFTER
 ##################################
 #     |               |          #
 #                      _         #
@@ -143,7 +145,7 @@ APRES
 #     |             |            #
 ##################################
 distanceToObjective: 0
-nombre d'iterations: 160
+iterations: 160
 depth: 6
 ```
 ```
@@ -186,6 +188,6 @@ distanceToObjective: 4
 #       |                   |    #
 ##################################
 distanceToObjective: 0
-nombre d'iterations: 454
+iterations: 454
 depth: 7
 ```
