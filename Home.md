@@ -29,7 +29,7 @@ This project will be organized following a weekly schedule, with at least a meet
 | 24/02      | Charles, Marc: Finish gameboard generation. Louis, Arnaud, JB: create a GUI to display the gameboard. Lucas, Adrien: Alternative, optimized gameboard   | Finished gameboard generation, un-interactive gameboard GUI, abstracted gameboard and created alternative optimized gameboard  |   |
 | 02/03      |       |   |   |
 | 09/03      |   Week off    |   |   |
-| 16/03      |       |   |   |
+| 16/03      |   Finalize UI, generate gameboard from the boards given in the physical game, create data structures for tree searches, start the report.    |   |   |
 | 23/03      |       |   | Feedback on sources by BibINSA, start of project report writing |
 | 30/03      |       |   |   |
 | 06/04      |       |   |   |
